@@ -5,13 +5,13 @@ import useTypewriter from "../hooks/useTypewriter";
 import { HERO_SKILLS, PROFILE, ROLES, STATS } from "../data";
 
 // To use a real photo: put it in /public (e.g. /public/me.jpg) and set PHOTO = "./me.jpg"
-const PHOTO = "/Samee.png";
-const ORBIT_PATH = "M 80 25 H 300 Q 330 25 330 55 V 385 Q 330 415 300 415 H 80 Q 50 415 50 385 V 55 Q 50 25 80 25";
+const PHOTO = `${import.meta.env.BASE_URL}Samee.png`;
+const ORBIT_PATH = "M 18 -12 H 362 Q 392 -12 392 18 V 457 Q 392 487 362 487 H 18 Q -12 487 -12 457 V 18 Q -12 -12 18 -12";
 
 export default function Hero() {
   const typed = useTypewriter(ROLES);
   const [skillOffset, setSkillOffset] = useState(0);
-  const orbitDuration = 24;
+  const orbitDuration = 32;
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -48,19 +48,22 @@ export default function Hero() {
           </div>
           <svg
             aria-hidden="true"
-            viewBox="0 0 380 475"
+            viewBox="-30 -30 440 535"
             preserveAspectRatio="none"
-            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", overflow: "visible", pointerEvents: "none", zIndex: 2 }}
+            style={{ position: "absolute", left: -25, top: -35, width: "calc(100% + 70px)", height: "calc(100% + 60px)", overflow: "visible", pointerEvents: "none", zIndex: 2 }}
           >
-            {[0, 1, 2].map((badgeIndex) => {
+            {[0, 1, 2, 3, 4, 5, 6].map((badgeIndex) => {
               const skill = HERO_SKILLS[(skillOffset + badgeIndex) % HERO_SKILLS.length];
               const width = Math.max(62, skill.length * 8 + 24);
+              const phase = badgeIndex / 7;
               return (
                 <g key={badgeIndex}>
                   <animateMotion
                     path={ORBIT_PATH}
                     dur={`${orbitDuration}s`}
-                    begin={`${-(badgeIndex * orbitDuration / 3)}s`}
+                    calcMode="linear"
+                    keyPoints={badgeIndex === 0 ? undefined : `${phase};1;0;${phase}`}
+                    keyTimes={badgeIndex === 0 ? undefined : `0;${1 - phase};${1 - phase + 0.001};1`}
                     repeatCount="indefinite"
                     rotate="0"
                   />

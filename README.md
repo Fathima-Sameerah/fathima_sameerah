@@ -17,4 +17,4 @@ npm run build    # production build in /dist
 
 ## Deploy free
 - Vercel: import the GitHub repo, framework "Vite", deploy.
-- GitHub Pages: build, then publish the `dist` folder.
+- GitHub Pages: the workflow in `.github/workflows/deploy.yml` builds and publishes `dist` whenever you push to `main`. In the repository settings, set Pages source to **GitHub Actions**.
