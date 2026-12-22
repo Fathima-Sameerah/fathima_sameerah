@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { useReducedMotion } from "framer-motion";
 import { EnvelopeSimple, DownloadSimple } from "@phosphor-icons/react";
 import Reveal from "./Reveal";
 import useTypewriter from "../hooks/useTypewriter";
@@ -11,17 +10,15 @@ const ORBIT_PATH = "M 80 25 H 300 Q 330 25 330 55 V 385 Q 330 415 300 415 H 80 Q
 
 export default function Hero() {
   const typed = useTypewriter(ROLES);
-  const reduce = useReducedMotion();
   const [skillOffset, setSkillOffset] = useState(0);
   const orbitDuration = 24;
 
   useEffect(() => {
-    if (reduce) return undefined;
     const timer = window.setInterval(() => {
       setSkillOffset((offset) => (offset + 1) % HERO_SKILLS.length);
     }, 3000);
     return () => window.clearInterval(timer);
-  }, [reduce]);
+  }, []);
 
   return (
     <section id="home" className="w hero">
@@ -58,19 +55,15 @@ export default function Hero() {
             {[0, 1, 2].map((badgeIndex) => {
               const skill = HERO_SKILLS[(skillOffset + badgeIndex) % HERO_SKILLS.length];
               const width = Math.max(62, skill.length * 8 + 24);
-              const staticPoints = [[80, 25], [330, 220], [50, 300]];
-              const [x, y] = staticPoints[badgeIndex];
               return (
-                <g key={badgeIndex} transform={reduce ? `translate(${x} ${y})` : undefined}>
-                  {!reduce && (
-                    <animateMotion
-                      path={ORBIT_PATH}
-                      dur={`${orbitDuration}s`}
-                      begin={`${-(badgeIndex * orbitDuration / 3)}s`}
-                      repeatCount="indefinite"
-                      rotate="0"
-                    />
-                  )}
+                <g key={badgeIndex}>
+                  <animateMotion
+                    path={ORBIT_PATH}
+                    dur={`${orbitDuration}s`}
+                    begin={`${-(badgeIndex * orbitDuration / 3)}s`}
+                    repeatCount="indefinite"
+                    rotate="0"
+                  />
                   <g transform={`translate(${-width / 2} -15)`}>
                     <rect width={width} height="30" rx="11" fill="var(--s2)" stroke="var(--ln)" />
                     <text
