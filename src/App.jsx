@@ -10,16 +10,19 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <main id="main">
-      <Nav />
-      <Hero />
-      <Tagline />
-      <About />
-      <Experience />
-      <Skills />
-      <Projects />
-      <Contact />
-      <Footer />
-    </main>
+    <>
+      <a className="skip" href="#main">Skip to content</a>
+      <main id="main">
+        <Nav />
+        <Hero />
+        <Tagline />
+        <About />
+        <Experience />
+        <Skills />
+        <Projects />
+        <Contact />
+        <Footer />
+      </main>
+    </>
   );
 }
