@@ -54,7 +54,7 @@ export const EXPERIENCE = [
 
 export const EDUCATION = [
   ["Bachelor of ICT in Software Technology", "University of Sri Jayewardenepura", "Aug 2022 – Feb 2026"],
-  ["Diploma in Web Development", "Hands For Nation Academy", "2021 – 2022"],
+  ["Diploma in Web Development", "Eduwide Academy", "2021 – 2022"],
   ["Diploma in Digital Marketing", "IEBT Campus", "2026"],
 ];
 
