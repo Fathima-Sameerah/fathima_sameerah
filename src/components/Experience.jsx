@@ -4,7 +4,10 @@ import { EXPERIENCE } from "../data";
 export default function Experience() {
   return (
     <section id="experience" className="w">
-      <Reveal><h2 className="h2 gt">Where I’ve worked</h2></Reveal>
+      <Reveal>
+        <p className="section-kicker">Experience</p>
+        <h2 className="section-title">Where I’ve worked</h2>
+      </Reveal>
       <div className="tl" style={{ marginTop: 48 }}>
         {EXPERIENCE.map(([role, company, dates, text], i) => (
           <Reveal key={role} delay={i * 0.1}>

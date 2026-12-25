@@ -38,7 +38,8 @@ export default function Contact() {
     <section id="contact" className="w">
       <div className="g2" style={{ alignItems: "start" }}>
         <Reveal>
-          <h2 className="h2 gt">Let’s build your next product</h2>
+          <p className="section-kicker">Contact</p>
+          <h2 className="section-title">Let’s build your next product</h2>
           <p className="sub" style={{ marginTop: 16 }}>Tell me what you’re making and when you need it. I reply to every message.</p>
           <div style={{ display: "grid", gap: 12, marginTop: 32 }}>
             <a className="btn" href={`mailto:${PROFILE.email}`}><EnvelopeSimple size={20} />{PROFILE.email}</a>
