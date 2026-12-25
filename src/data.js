@@ -48,7 +48,7 @@ export const ABOUT = {
 
 export const EXPERIENCE = [
   ["Software engineer", "Witsberry (Pvt) Ltd", "2025 to present", "Lead the web platform for a logistics product and maintain its React design system."],
-  ["Software engineer Intern", "Witsberry (Pvt) Ltd", "2024 to 202", "Designed and built marketing sites and web apps for twelve clients."],
+  ["Software engineer Intern", "Witsberry (Pvt) Ltd", "2024 to 2023", "Designed and built marketing sites and web apps for twelve clients."],
   
 ];
 
