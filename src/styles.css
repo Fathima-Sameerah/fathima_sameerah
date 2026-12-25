@@ -67,6 +67,14 @@ section[aria-label="Tagline"]{padding-bottom:64px}
 .about-card .ico{transition:transform .35s var(--e),background .35s var(--e)}
 @media(hover:hover){.about-card:hover{transform:translateY(-8px);border-color:rgba(255,122,26,.45);box-shadow:0 20px 48px rgba(0,0,0,.32),0 0 28px rgba(255,122,26,.08)}.about-card:hover::before{width:calc(100% - 64px)}.about-card:hover .ico{transform:translateY(-3px) rotate(-5deg);background:rgba(255,122,26,.24)}}
 @media(prefers-reduced-motion:reduce){.about-card,.about-card::before,.about-card .ico{transition:none}.about-card:hover{transform:none}}
+.education-list{margin-top:48px}
+.education-card{height:100%;display:flex;flex-direction:column;gap:12px}
+.education-date{color:var(--ye)}
+.education-institution{color:var(--or)}
+.education-subtitle{margin-top:56px;font-size:24px;line-height:32px;font-weight:600}
+.certification-list{margin-top:24px}
+.certification-card{height:100%;display:flex;align-items:flex-start;gap:16px}
+.certification-mark{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(255,122,26,.16);color:var(--ye);font-weight:700}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.tags span{padding:4px 12px;border-radius:999px;border:1px solid var(--ln);font-size:12px;line-height:16px;font-weight:500;color:#ddd}
 .tl{position:relative;display:grid;gap:16px}
 .tl .it{display:grid;gap:8px;padding:32px}

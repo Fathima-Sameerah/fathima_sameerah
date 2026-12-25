@@ -26,7 +26,6 @@ export default function Nav() {
                aria-current={active === id ? "page" : undefined}>{label}</a>
           ))}
         </div>
-        <a className="btn p" style={{ padding: "4px 12px", fontSize: 14, lineHeight: "20px" }} href="#contact">Let’s talk</a>
         <button className="burger" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X size={20} /> : <List size={20} />}
         </button>

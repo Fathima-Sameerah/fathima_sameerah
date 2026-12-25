@@ -14,7 +14,8 @@ export const PROFILE = {
 
 export const NAV = [
   ["home", "Home"], ["about", "About"], ["experience", "Experience"],
-  ["skills", "Skills"], ["projects", "Projects"], ["contact", "Contact"],
+  ["skills", "Skills"], ["projects", "Projects"], ["education", "Education"],
+  ["contact", "Contact"],
 ];
 
 export const ROLES = ["Web developer", "Software engineer", "UI/UX designer"];
@@ -49,6 +50,18 @@ export const EXPERIENCE = [
   ["Software engineer", "Witsberry (Pvt) Ltd", "2025 to present", "Lead the web platform for a logistics product and maintain its React design system."],
   ["Software engineer Intern", "Witsberry (Pvt) Ltd", "2024 to 202", "Designed and built marketing sites and web apps for twelve clients."],
   
+];
+
+export const EDUCATION = [
+  ["Bachelor of ICT in Software Technology", "University of Sri Jayewardenepura", "Aug 2022 – Feb 2026"],
+  ["Diploma in Web Development", "Hands For Nation Academy", "2021 – 2022"],
+  ["Diploma in Digital Marketing", "IEBT Campus", "2026"],
+];
+
+export const CERTIFICATIONS = [
+  ["Web Design", "University of Moratuwa"],
+  ["Python Programming", "University of Moratuwa"],
+  ["Python Programming", "Sigma Institute of Engineering, India"],
 ];
 
 export const SKILLS = [
