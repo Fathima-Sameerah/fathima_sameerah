@@ -58,6 +58,7 @@ section[aria-label="Tagline"]{padding-bottom:64px}
 .section-title{max-width:620px;padding-left:18px;border-left:3px solid var(--or);font-size:clamp(32px,4vw,48px);line-height:1.14;font-weight:600;letter-spacing:-.035em;color:var(--tx)}
 
 .g2{display:grid;gap:24px}@media(min-width:900px){.g2{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.contact-form{margin-top:110px}}
 .g3{display:grid;gap:16px}@media(min-width:768px){.g3{grid-template-columns:repeat(3,1fr)}}
 .card{padding:32px}.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:rgba(255,122,26,.16);color:var(--or);margin-bottom:24px}
 .about-cards{margin-top:64px}
@@ -79,5 +80,7 @@ label{display:grid;gap:8px}
 input,textarea{font:500 16px/24px "Manrope Variable",sans-serif;color:#fff;background:var(--s1);border:1px solid var(--ln);border-radius:12px;padding:8px 12px;width:100%}
 input:focus,textarea:focus{outline:2px solid var(--ye);outline-offset:2px}
 .er{color:#ff8a7a;font-size:12px;line-height:16px;min-height:16px}.ok{color:#4ade80;font-size:14px;line-height:20px}
-footer{padding:96px 0 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;color:var(--mu);font-size:14px;line-height:20px}
+footer{margin-top:24px;padding:32px 0 40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-top:1px solid var(--ln);color:var(--mu);font-size:14px;line-height:20px;text-align:center}
+.footer-top{color:var(--or);font-size:13px;font-weight:600;transition:color .3s var(--e)}
+.footer-top:hover{color:var(--ye)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}

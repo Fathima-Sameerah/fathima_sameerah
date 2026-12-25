@@ -49,7 +49,7 @@ export default function Contact() {
           </div>
         </Reveal>
         <Reveal delay={0.1}>
-          <form className="glass" onSubmit={submit} noValidate style={{ transform: "none" }}>
+          <form className="glass contact-form" onSubmit={submit} noValidate style={{ transform: "none" }}>
             <Field label="Your name" value={v.name} onChange={set("name")} error={errors.name} />
             <Field label="Email" value={v.email} onChange={set("email")} error={errors.email} />
             <Field label="Project details" textarea value={v.message} onChange={set("message")} error={errors.message} />

@@ -5,7 +5,7 @@ export default function Footer() {
     <div className="w">
       <footer>
         <span>© {new Date().getFullYear()} {PROFILE.name}</span>
-        <span>Built with React and Framer Motion</span>
+        <a className="footer-top" href="#home">Back to top ↑</a>
       </footer>
     </div>
   );

@@ -8,8 +8,8 @@ export const PROFILE = {
   initials: "FS",
   email: "sameerahsamuil@gmail.com",
   location: "Kurunegala, Sri Lanka",
-  github: "https://github.com/",
-  linkedin: "https://linkedin.com/",
+  github: "https://github.com/Fathima-Sameerah/",
+  linkedin: "https://www.linkedin.com/in/fathima-sameerah-000401219",
 };
 
 export const NAV = [
