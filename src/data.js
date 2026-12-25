@@ -46,8 +46,8 @@ export const ABOUT = {
 };
 
 export const EXPERIENCE = [
-  ["Senior software engineer", "Northbeam Labs", "2023 to present", "Lead the web platform for a logistics product and maintain its React design system."],
-  ["Web developer and UI designer", "Kettle Studio", "2021 to 2023", "Designed and built marketing sites and web apps for twelve clients."],
+  ["Software engineer", "Witsberry (Pvt) Ltd", "2024 to present", "Lead the web platform for a logistics product and maintain its React design system."],
+  ["Software engineer Intern", "Witsberry (Pvt) Ltd", "2021 to 2023", "Designed and built marketing sites and web apps for twelve clients."],
   ["Junior developer", "Brightfield Digital", "2019 to 2021", "Shipped features, fixed bugs and learned how production teams work."],
 ];
 
