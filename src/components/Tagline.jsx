@@ -5,7 +5,7 @@ import { TAGLINE } from "../data";
 export default function Tagline() {
   const reduce = useReducedMotion();
   return (
-    <section className="w" aria-label="Tagline">
+    <section className="w tagline-section" aria-label="Tagline">
       <p className="tag">
         {TAGLINE.split(" ").map((word, i) => (
           <motion.span key={i} style={{ display: "inline-block", marginRight: ".28em" }}

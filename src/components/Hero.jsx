@@ -11,7 +11,7 @@ const ORBIT_PATH = "M 18 -12 H 362 Q 392 -12 392 18 V 457 Q 392 487 362 487 H 18
 export default function Hero() {
   const typed = useTypewriter(ROLES);
   const [skillOffset, setSkillOffset] = useState(0);
-  const orbitDuration = 32;
+  const orbitDuration = 18;
 
   useEffect(() => {
     const timer = window.setInterval(() => {

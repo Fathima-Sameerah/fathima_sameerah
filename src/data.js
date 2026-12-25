@@ -33,11 +33,11 @@ export const STATS = [
 ];
 
 export const TAGLINE =
-  "Good software feels obvious. I handle the design, the code and the details in between, so your users never have to think about them.";
+  "I turn ideas into fast, beautiful websites and applications that feel effortless to use, perform flawlessly, and help businesses grow.";
 
 export const ABOUT = {
   title: "One person for design and code",
-  text: "I’m a web developer, software engineer and UI/UX designer based in Colombo, Sri Lanka. I work with startups and product teams, and I’m comfortable owning a feature from research to release.",
+  text: "I'm a web developer, software engineer, and UI/UX designer passionate about building digital experiences that combine thoughtful design with reliable technology. I enjoy working across the entire development process, from understanding ideas and designing interfaces to writing code and bringing products to life.",
   cards: [
     [Layout, "Design led", "I start in Figma, test with real users, then build what I designed."],
     [Code, "Clean code", "Typed, tested and documented so teams can build on it."],
