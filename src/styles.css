@@ -67,10 +67,16 @@ section[aria-label="Tagline"]{padding-bottom:64px}
 .about-card .ico{transition:transform .35s var(--e),background .35s var(--e)}
 @media(hover:hover){.about-card:hover{transform:translateY(-8px);border-color:rgba(255,122,26,.45);box-shadow:0 20px 48px rgba(0,0,0,.32),0 0 28px rgba(255,122,26,.08)}.about-card:hover::before{width:calc(100% - 64px)}.about-card:hover .ico{transform:translateY(-3px) rotate(-5deg);background:rgba(255,122,26,.24)}}
 @media(prefers-reduced-motion:reduce){.about-card,.about-card::before,.about-card .ico{transition:none}.about-card:hover{transform:none}}
-.education-list{margin-top:48px}
-.education-card{height:100%;display:flex;flex-direction:column;gap:12px}
+.education-timeline{position:relative;display:grid;gap:0;max-width:850px;margin:48px 0 0;padding:0;list-style:none}
+.education-timeline::before{position:absolute;top:10px;bottom:18px;left:8px;width:2px;background:linear-gradient(to bottom,var(--or),rgba(255,122,26,.12));content:""}
+.education-item{position:relative;padding:0 0 38px 38px}
+.education-item::before{position:absolute;top:4px;left:0;width:18px;height:18px;border:1px solid var(--or);border-radius:50%;background:var(--bg);box-shadow:0 0 0 4px rgba(255,122,26,.08);content:"";animation:education-pulse 3s ease-in-out infinite}
+.education-item:last-child{padding-bottom:0}
+.education-entry{transition:transform .35s var(--e)}
+.education-item:hover .education-entry{transform:translateX(6px)}
 .education-date{color:var(--ye)}
-.education-institution{color:var(--or)}
+.education-institution{margin-top:6px;color:var(--or)}
+@keyframes education-pulse{0%,100%{box-shadow:0 0 0 3px rgba(255,122,26,.07)}50%{box-shadow:0 0 0 7px rgba(255,122,26,.15)}}
 .education-subtitle{margin-top:56px;font-size:24px;line-height:32px;font-weight:600}
 .certification-list{margin-top:24px}
 .certification-card{height:100%;display:flex;align-items:flex-start;gap:16px}

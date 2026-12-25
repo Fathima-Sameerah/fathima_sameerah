@@ -9,17 +9,19 @@ export default function Education() {
         <h2 className="section-title">Education &amp; certifications</h2>
       </Reveal>
 
-      <div className="g3 education-list">
+      <ol className="education-timeline">
         {EDUCATION.map(([qualification, institution, dates], i) => (
-          <Reveal key={qualification} delay={i * 0.1}>
-            <article className="glass card education-card">
-              <span className="cap education-date">{dates}</span>
-              <h3 className="t1">{qualification}</h3>
-              <p className="t4 education-institution">{institution}</p>
-            </article>
-          </Reveal>
+          <li className="education-item" key={qualification}>
+            <Reveal delay={i * 0.16}>
+              <article className="education-entry">
+                <span className="cap education-date">{dates}</span>
+                <h3 className="t1">{qualification}</h3>
+                <p className="t4 education-institution">{institution}</p>
+              </article>
+            </Reveal>
+          </li>
         ))}
-      </div>
+      </ol>
 
       <Reveal delay={0.15}>
         <h3 className="education-subtitle">Certifications</h3>
